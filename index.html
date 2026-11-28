@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12172f">
+  <meta name="description" content="ورود به فروشگاه نمایشی نواشاپ">
+  <title>ورود به حساب کاربری | نواشاپ</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="login" class="login-page">
+  <main class="login-layout">
+    <section class="login-showcase" aria-label="معرفی فروشگاه">
+      <div class="brand brand--light"><span class="brand-icon">N</span><span>نوا<span class="brand-accent">شاپ</span><small>NOVA SHOP</small></span></div>
+      <div class="showcase-copy">
+        <span class="overline"><span class="overline-dot"></span> تجربه‌ای تازه از خرید آنلاین</span>
+        <h1>انتخاب هوشمند،<br><span>خرید دلنشین.</span></h1>
+        <p>دنیایی از محصولات دیجیتال با تجربه خریدی سریع، روان و چشم‌نواز؛ از انتخاب محصول تا پیگیری سفارش.</p>
+        <div class="showcase-points"><span>✦ طراحی مدرن</span><span>✦ سفارش آسان</span><span>✦ رهگیری آنلاینِ نمایشی</span></div>
+      </div>
+      <div class="showcase-art" aria-hidden="true">
+        <div class="showcase-orbit orbit-one"></div>
+        <div class="showcase-orbit orbit-two"></div>
+        <div class="floating-showcase-item showcase-watch"><img src="assets/watch.svg" alt=""></div>
+        <div class="floating-showcase-item showcase-earbuds"><img src="assets/earbuds.svg" alt=""></div>
+        <div class="showcase-glow"></div>
+      </div>
+      <p class="showcase-footer">NOVA SHOP <span>©</span> 2026 · نسخه نمایشی</p>
+    </section>
+    <section class="login-panel">
+      <div class="login-panel-inner">
+        <div class="login-topline"><span class="pill pill-soft"><span class="pill-dot"></span> نسخه دموی فروشگاه</span><span class="mini-sparkle">✧</span></div>
+        <div class="login-heading"><div class="welcome-icon" aria-hidden="true">✳</div><h2>خوش برگشتی!</h2><p>برای مشاهده محصولات و مدیریت خرید، وارد حساب کاربری‌ات شو.</p></div>
+        <form id="loginForm" class="form-stack" novalidate>
+          <div class="field"><label for="loginEmail">ایمیل</label><div class="input-wrap"><span class="field-icon" aria-hidden="true">✉</span><input id="loginEmail" name="email" type="email" placeholder="you@example.com" autocomplete="username" dir="ltr" required><span class="input-corner">@</span></div></div>
+          <div class="field"><div class="label-row"><label for="loginPassword">رمز عبور</label><span class="muted-mini">اطلاعات آزمایشی پایین صفحه</span></div><div class="input-wrap"><span class="field-icon" aria-hidden="true">♧</span><input id="loginPassword" name="password" type="password" placeholder="••••••••" autocomplete="current-password" dir="ltr" required><button type="button" id="togglePassword" class="input-action" aria-label="نمایش رمز عبور" aria-pressed="false">نمایش</button></div></div>
+          <p id="loginError" class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">ورود به پنل کاربری <span aria-hidden="true">←</span></button>
+        </form>
+        <div class="demo-credentials"><div class="demo-credentials-top"><strong>حساب آماده برای آزمایش</strong><span class="demo-tag">DEMO</span></div><p>ایمیل: <b dir="ltr">demo@novashop.ir</b></p><p>رمز عبور: <b dir="ltr">Demo@1234</b></p><button id="fillDemo" type="button" class="demo-fill">قرار دادن اطلاعات آزمایشی در فرم <span aria-hidden="true">←</span></button></div>
+        <p class="login-disclaimer">این نسخه آموزشی است؛ ورود و پرداخت واقعی در آن انجام نمی‌شود.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
